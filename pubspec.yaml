@@ -1,0 +1,15 @@
+name: god_of_war_3_mobile
+description: تجربة God of War III مستوحاة من الفيديو مع مقدمة، مشاهد القصة، قتال جبل أوليمبوس، وأزرار تحكم مخصصة للموبايل.
+publish_to: "none"
+version: 1.0.0+1
+
+environment:
+  sdk: ">=3.4.0 <4.0.0"
+
+dependencies:
+  flutter:
+    sdk: flutter
+  shared_preferences: ^2.3.3
+
+flutter:
+  uses-material-design: true
